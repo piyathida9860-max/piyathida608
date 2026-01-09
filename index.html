@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solving Problems with Scratch | ม.2</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container nav-content">
+            <div class="logo">Scratch<span style="color:white">Edu</span></div>
+            <div class="nav-links">
+                <a href="#algorithm">อัลกอริทึม</a>
+                <a href="#variables">ตัวแปร</a>
+                <a href="#conditionals">เงื่อนไข</a>
+                <a href="#loops">วนซ้ำ</a>
+                <a href="#operators">ตัวดำเนินการ</a>
+                <a href="#debugging">ดีบัก</a>
+                <a href="quiz.html" style="color:var(--color-events);">✨ แบบทดสอบ</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="floating">
+                <img src="รูป1.png" alt="Scratch"
+                    style="max-width: 300px; width: 100%; filter: drop-shadow(0 10px 20px rgba(0,0,0,0.3)); border-radius: 20px;">
+            </div>
+            <h1 class="hero-title">การแก้ปัญหาด้วย Scratch<br><span
+                    style="font-size:0.6em; opacity:0.9;">เพื่อการเรียนการสอน</span></h1>
+            <p class="hero-subtitle">เรียนรู้วิธีคิดอย่างเป็นระบบ ออกแบบอัลกอริทึม
+                และสนุกไปกับการเขียนโปรแกรมแบบบล็อกสำหรับนักเรียนชั้นมัธยมศึกษาปีที่ 2</p>
+            <div style="display:flex; gap:15px; justify-content:center;">
+                <a href="#algorithm" class="cta-button">เริ่มต้นบทเรียน</a>
+                <a href="https://apinlovereal.com/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%9B%E0%B8%B1%E0%B8%8D%E0%B8%AB%E0%B8%B2%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2-scratch/"
+                    target="_blank" class="cta-button"
+                    style="background:transparent; border:2px solid var(--color-motion); color:var(--color-motion);">อ่านบทความต้นฉบับ</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Intro Section: Why Scratch? -->
+    <section id="intro" style="padding-bottom:0;">
+        <div class="container">
+            <div class="glass-panel" style="padding:40px; text-align:center;">
+                <h2 style="color:var(--color-motion); margin-bottom:20px;">ทำไมต้องเรียน Scratch?</h2>
+                <div style="max-width:800px; margin:0 auto; color:var(--text-secondary);">
+                    <p style="margin-bottom:20px; font-size:1.1rem;">
+                        <strong>Scratch</strong> ไม่ใช่แค่เกม แต่คือเครื่องมือฝึก <strong>Computational
+                            Thinking</strong> (การคิดเชิงคำนวณ)
+                        ที่ช่วยให้เราแก้ปัญหาได้อย่างเป็นระบบ ผ่านการเขียนโปรแกรมแบบ Block-based ที่เข้าใจง่าย
+                    </p>
+                    <div style="display:flex; justify-content:center; gap:20px; flex-wrap:wrap;">
+                        <span class="scratch-block block-control">🧩 Decompose (ย่อยปัญหา)</span>
+                        <span class="scratch-block block-looks">🎨 Pattern (หารูปแบบ)</span>
+                        <span class="scratch-block block-sensing">🤖 Algorithm (ออกแบบขั้นตอน)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 1: Algorithm -->
+    <section id="algorithm">
+        <div class="container">
+            <h2 class="section-title" style="text-align:center; font-size:2.5rem; margin-bottom:20px;">1.
+                การออกแบบอัลกอริทึม (Algorithm)</h2>
+            <div style="text-align:center; margin-bottom:50px;">
+                <a href="https://codegeniusacademy.com/algorithm-design/" target="_blank"
+                    style="color:var(--color-sensing); text-decoration:none; font-size:1.1rem; border-bottom:1px dashed var(--color-sensing);">อ่านเพิ่มเติม:
+                    Code Genius Academy <span style="font-size:0.8em;">↗</span></a>
+            </div>
+
+            <div class="card-grid">
+                <!-- Concept Card -->
+                <div class="glass-panel concept-card">
+                    <div class="card-icon">🧠</div>
+                    <div class="card-title">การวิเคราะห์ปัญหา</div>
+                    <p>ก่อนเริ่มลากบล็อก ต้องวางแผนให้ชัดเจน:</p>
+                    <ul style="list-style:none; margin-top:15px; text-align:left;">
+                        <li style="margin-bottom:10px;">📥 <strong>Input (ข้อมูลเข้า):</strong> สิ่งที่เราต้องรับเข้ามา
+                        </li>
+                        <li style="margin-bottom:10px;">⚙️ <strong>Process (ประมวลผล):</strong> วิธีการคิดคำนวณ</li>
+                        <li>📤 <strong>Output (ข้อมูลออก):</strong> ผลลัพธ์ที่ต้องการ</li>
+                    </ul>
+                </div>
+
+                <!-- Pseudocode Card -->
+                <div class="glass-panel concept-card">
+                    <div class="card-icon">📝</div>
+                    <div class="card-title">รหัสลำลอง (Pseudocode)</div>
+                    <p>การเขียนขั้นตอนเป็น "ภาษาคน" ให้อ่านเข้าใจง่าย ก่อนแปลงเป็นโค้ด</p>
+                    <div
+                        style="background:rgba(0,0,0,0.2); padding:15px; border-radius:10px; margin-top:15px; text-align:left; font-family:monospace;">
+                        1. เริ่มต้น<br>
+                        2. รับค่าคะแนน<br>
+                        3. ถ้า คะแนน > 50 ผ่าน<br>
+                        4. จบการทำงาน
+                    </div>
+                </div>
+
+                <!-- Flowchart Card -->
+                <div class="glass-panel concept-card">
+                    <div class="card-icon">💠</div>
+                    <div class="card-title">ผังงาน (Flowchart)</div>
+                    <p>ใช้สัญลักษณ์มาตรฐานเพื่อแสดงทิศทาง:</p>
+                    <div style="display:flex; justify-content:space-around; margin-top:20px;">
+                        <div style="text-align:center;">
+                            <div
+                                style="width:40px; height:20px; border:2px solid var(--color-motion); border-radius:10px; margin:0 auto;">
+                            </div><small>Start/End</small>
+                        </div>
+                        <div style="text-align:center;">
+                            <div
+                                style="width:40px; height:20px; border:2px solid var(--color-sensing); transform:skew(-20deg); margin:0 auto;">
+                            </div><small>Input/Output</small>
+                        </div>
+                        <div style="text-align:center;">
+                            <div style="width:40px; height:20px; border:2px solid var(--color-control); margin:0 auto;">
+                            </div><small>Process</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Variables -->
+    <section id="variables"
+        style="background: linear-gradient(180deg, var(--bg-dark) 0%, rgba(255, 140, 26, 0.1) 100%);">
+        <div class="container">
+            <h2 class="section-title" style="text-align:center; font-size:2.5rem; margin-bottom:50px;">2. ตัวแปร
+                (Variables)</h2>
+            <p style="text-align:center; max-width:800px; margin:0 auto 50px; color:var(--text-secondary);">
+                หัวใจสำคัญของการคำนวณ คือการ "เก็บข้อมูล" ไว้ในกล่องที่มีชื่อเรียก</p>
+
+            <div style="display:flex; flex-wrap:wrap; gap:40px; justify-content:center;">
+
+                <!-- Variable Creation -->
+                <div class="glass-panel" style="flex:1; min-width:300px; padding:30px;">
+                    <h3>การสร้างและกำหนดค่า</h3>
+                    <p style="margin-bottom:20px; color:var(--text-secondary);">ชื่อตัวแปรควรสื่อความหมาย เช่น <span
+                            style="color:var(--color-variables)">score</span>, <span
+                            style="color:var(--color-variables)">price</span></p>
+
+                    <div class="scratch-block block-variable">
+                        set <span class="block-input">score</span> to <span class="block-input">0</span>
+                    </div>
+                    <p><small>กำหนดค่าเริ่มต้นเป็น 0</small></p>
+
+                    <div class="scratch-block block-variable" style="margin-top:20px;">
+                        change <span class="block-input">score</span> by <span class="block-input">1</span>
+                    </div>
+                    <p><small>เพิ่มค่าทีละ 1 (เช่น เก็บเหรียญได้)</small></p>
+                </div>
+
+                <!-- Scope -->
+                <div class="glass-panel" style="flex:1; min-width:300px; padding:30px;">
+                    <h3>ขอบเขตตัวแปร (Scope)</h3>
+                    <div style="margin-top:20px;">
+                        <div style="display:flex; align-items:center; margin-bottom:15px;">
+                            <div
+                                style="width:30px; height:30px; background:var(--color-motion); border-radius:50%; margin-right:15px;">
+                            </div>
+                            <div>
+                                <strong>For this sprite only</strong>
+                                <p style="font-size:0.9rem; color:var(--text-secondary);">ใช้เฉพาะตัวละครนี้ (เช่น
+                                    พลังชีวิตของศัตรูแต่ละตัว)</p>
+                            </div>
+                        </div>
+                        <div style="display:flex; align-items:center;">
+                            <div style="display:flex; gap:5px; margin-right:15px;">
+                                <div
+                                    style="width:20px; height:20px; background:var(--color-motion); border-radius:50%;">
+                                </div>
+                                <div style="width:20px; height:20px; background:var(--color-looks); border-radius:50%;">
+                                </div>
+                            </div>
+                            <div>
+                                <strong>For all sprites</strong>
+                                <p style="font-size:0.9rem; color:var(--text-secondary);">ใช้ร่วมกันทุกตัว (เช่น
+                                    คะแนนรวม, เวลา)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Conditionals -->
+    <section id="conditionals">
+        <div class="container">
+            <h2 class="section-title" style="text-align:center; font-size:2.5rem; margin-bottom:50px;">3. การตัดสินใจ
+                (Conditionals)</h2>
+
+            <div class="card-grid">
+                <!-- If Then -->
+                <div class="glass-panel" style="padding:30px;">
+                    <h3 style="color:var(--color-control);">If... Then</h3>
+                    <p style="margin-bottom:15px;">เงื่อนไขทางเดียว: "ถ้าจริง... ถึงจะทำ"</p>
+                    <div class="scratch-block block-control" style="flex-direction:column; align-items:flex-start;">
+                        <div style="display:flex; align-items:center;">
+                            if <div class="scratch-block block-sensing" style="margin:0 5px; padding:2px 10px;">touching
+                                <span
+                                    style="display:inline-block; width:15px; height:15px; background:green; margin-left:5px; border-radius:3px;"></span>
+                                ?
+                            </div> then
+                        </div>
+                        <div class="scratch-block block-looks" style="margin-left:20px;">say <span
+                                class="block-input">ชนะ!</span></div>
+                    </div>
+                </div>
+
+                <!-- If Else -->
+                <div class="glass-panel" style="padding:30px;">
+                    <h3 style="color:var(--color-control);">If... Then... Else</h3>
+                    <p style="margin-bottom:15px;">เงื่อนไขสองทาง: "ถ้าจริงทำ A, ถ้าไม่จริงทำ B"</p>
+                    <div class="scratch-block block-control" style="flex-direction:column; align-items:flex-start;">
+                        <div style="display:flex; align-items:center;">
+                            if <div class="scratch-block block-operator" style="margin:0 5px; padding:2px 10px;"><span
+                                    class="block-input">score</span> > 50</div> then
+                        </div>
+                        <div class="scratch-block block-looks" style="margin-left:20px;">say <span
+                                class="block-input">ผ่าน</span></div>
+                        <div style="width:100%; padding:5px;">else</div>
+                        <div class="scratch-block block-looks" style="margin-left:20px;">say <span
+                                class="block-input">ตก</span></div>
+                    </div>
+                </div>
+
+                <div class="glass-panel" style="padding:30px;">
+                    <h3 style="color:var(--color-operators);">ตัวดำเนินการเปรียบเทียบ</h3>
+                    <p>เครื่องมือตรวจสอบเงื่อนไข</p>
+                    <div style="margin-top:20px;">
+                        <div class="scratch-block block-operator" style="margin:5px;"> <span class="block-input">
+                            </span> > 50 </div>
+                        <div class="scratch-block block-operator" style="margin:5px;"> <span class="block-input">
+                            </span>
+                            < 50 </div>
+                                <div class="scratch-block block-operator" style="margin:5px;"> <span
+                                        class="block-input"> </span> = 50 </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <script src="script.js"></script> <!-- Placeholder to be kept at end -->
+
+    <!-- Section 4: Loops -->
+    <section id="loops" style="background: linear-gradient(180deg, var(--bg-dark) 0%, rgba(207, 99, 207, 0.1) 100%);">
+        <div class="container">
+            <h2 class="section-title" style="text-align:center; font-size:2.5rem; margin-bottom:50px;">4. การวนซ้ำ
+                (Loops)</h2>
+
+            <div style="display:flex; flex-wrap:wrap; gap:30px; justify-content:center;">
+
+                <!-- Repeat n -->
+                <div class="glass-panel" style="flex:1; min-width:300px; padding:30px;">
+                    <h3 style="color:var(--color-control);">Repeat (ทำซ้ำตามจำนวน)</h3>
+                    <p style="margin:15px 0;">รู้จำนวนรอบที่แน่นอน</p>
+                    <div class="scratch-block block-control" style="flex-direction:column; align-items:flex-start;">
+                        <div style="display:flex; align-items:center;">
+                            repeat <span class="block-input">4</span>
+                        </div>
+                        <div class="scratch-block block-motion" style="margin-left:20px;">move <span
+                                class="block-input">10</span> steps</div>
+                    </div>
+                    <p style="margin-top:10px; font-size:0.9rem; color:var(--text-secondary);">เช่น
+                        เดินเป็นรูปสี่เหลี่ยม</p>
+                </div>
+
+                <!-- Forever -->
+                <div class="glass-panel" style="flex:1; min-width:300px; padding:30px;">
+                    <h3 style="color:var(--color-control);">Forever (ทำซ้ำตลอดไป)</h3>
+                    <p style="margin:15px 0;">ไม่รู้จบ จนกว่าจะกดหยุด</p>
+                    <div class="scratch-block block-control" style="flex-direction:column; align-items:flex-start;">
+                        <div style="display:flex; align-items:center;">
+                            forever
+                        </div>
+                        <div class="scratch-block block-motion" style="margin-left:20px;">next costume</div>
+                        <div class="scratch-block block-control" style="margin-left:20px;">wait <span
+                                class="block-input">0.1</span> secs</div>
+                        <div style="display:flex; align-items:center;">
+                            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMCAxMCI+PHBhdGggZD0iTTEgMWgxOGw0IDRIMXoiIGZpbGw9IiNGRkFCMTkhaS8+PC9zdmc+"
+                                style="width:20px; opacity:0;" /> <!-- Spacer -->
+                        </div>
+                    </div>
+                    <p style="margin-top:10px; font-size:0.9rem; color:var(--text-secondary);">เช่น แอนิเมชันเดิน,
+                        ตรวจจับการชน</p>
+                </div>
+
+                <!-- Repeat Until -->
+                <div class="glass-panel" style="flex:1; min-width:300px; padding:30px;">
+                    <h3 style="color:var(--color-control);">Repeat Until (ทำจนกว่า)</h3>
+                    <p style="margin:15px 0;">ทำไปเรื่อยๆ จนเงื่อนไขเป็นจริง</p>
+                    <div class="scratch-block block-control" style="flex-direction:column; align-items:flex-start;">
+                        <div style="display:flex; align-items:center;">
+                            repeat until <div class="scratch-block block-sensing"
+                                style="margin:0 5px; padding:2px 10px;">touching <span
+                                    style="display:inline-block; width:15px; height:15px; background:brown; margin-left:5px; border-radius:3px;"></span>
+                                ?</div>
+                        </div>
+                        <div class="scratch-block block-motion" style="margin-left:20px;">change y by <span
+                                class="block-input">-5</span></div>
+                    </div>
+                    <p style="margin-top:10px; font-size:0.9rem; color:var(--text-secondary);">เช่น ปล่อยของตกจนถึงพื้น
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Input & Operators -->
+    <section id="operators">
+        <div class="container">
+            <h2 class="section-title" style="text-align:center; font-size:2.5rem; margin-bottom:50px;">5.
+                การรับค่าและคำนวณ</h2>
+
+            <div class="card-grid">
+                <!-- Input -->
+                <div class="glass-panel" style="padding:30px;">
+                    <div class="card-icon">⌨️</div>
+                    <h3 style="color:var(--color-sensing);">การรับค่า (Sensing)</h3>
+                    <p style="margin:15px 0;">ถามและรอคำตอบ</p>
+                    <div class="scratch-block block-sensing">ask <span class="block-input">ชื่ออะไร?</span> and wait
+                    </div>
+                    <div style="margin-top:10px;">
+                        เก็บคำตอบใน: <span class="scratch-block block-sensing"
+                            style="border-radius:20px; padding:5px 15px;">answer</span>
+                    </div>
+                </div>
+
+                <!-- Math -->
+                <div class="glass-panel" style="padding:30px;">
+                    <div class="card-icon">➕</div>
+                    <h3 style="color:var(--color-operators);">คณิตศาสตร์</h3>
+                    <p style="margin:15px 0;">การดำเนินการพื้นฐาน</p>
+                    <div style="display:grid; grid-template-columns: 1fr 1fr; gap:10px;">
+                        <span class="scratch-block block-operator"><span class="block-input"> </span> + <span
+                                class="block-input"> </span></span>
+                        <span class="scratch-block block-operator"><span class="block-input"> </span> - <span
+                                class="block-input"> </span></span>
+                        <span class="scratch-block block-operator"><span class="block-input"> </span> * <span
+                                class="block-input"> </span></span>
+                        <span class="scratch-block block-operator"><span class="block-input"> </span> / <span
+                                class="block-input"> </span></span>
+                    </div>
+                </div>
+
+                <!-- Logic -->
+                <div class="glass-panel" style="padding:30px;">
+                    <div class="card-icon">⚖️</div>
+                    <h3 style="color:var(--color-operators);">ตรรกศาสตร์</h3>
+                    <p style="margin:15px 0;">เงื่อนไขซับซ้อน</p>
+                    <div style="display:flex; flex-direction:column; gap:10px;">
+                        <span class="scratch-block block-operator"><span class="block-input" style="width:20px;"></span>
+                            and <span class="block-input" style="width:20px;"></span></span>
+                        <span class="scratch-block block-operator"><span class="block-input" style="width:20px;"></span>
+                            or <span class="block-input" style="width:20px;"></span></span>
+                        <span class="scratch-block block-operator">not <span class="block-input"
+                                style="width:20px;"></span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Debugging -->
+    <section id="debugging"
+        style="background: linear-gradient(180deg, var(--bg-dark) 0%, rgba(255, 60, 60, 0.1) 100%);">
+        <div class="container">
+            <div class="glass-panel" style="padding:40px; border:1px solid rgba(255,90,90,0.3);">
+                <div style="text-align:center; margin-bottom:40px;">
+                    <h2 class="section-title" style="font-size:2.5rem; margin-bottom:15px;">6. การค้นหาข้อผิดพลาด
+                        (Debugging) 🐛</h2>
+                    <p style="color:var(--text-secondary);">"โปรแกรมไม่ทำงานตามที่คิด ไม่ใช่เรื่องแปลก"</p>
+                </div>
+
+                <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap:40px;">
+                    <div>
+                        <h3>ประเภทข้อผิดพลาด</h3>
+                        <ul style="list-style:none; margin-top:15px;">
+                            <li
+                                style="margin-bottom:15px; padding:15px; background:rgba(255,255,255,0.05); border-radius:10px;">
+                                <strong style="color:var(--color-variables);">Logical Error</strong>
+                                <p style="font-size:0.9rem; margin-top:5px;">โปรแกรมรันได้ แต่ผลลัพธ์ผิด (เช่น
+                                    สูตรคำนวณผิด)</p>
+                            </li>
+                            <li style="padding:15px; background:rgba(255,255,255,0.05); border-radius:10px;">
+                                <strong style="color:var(--color-events);">Sequence Error</strong>
+                                <p style="font-size:0.9rem; margin-top:5px;">วางลำดับบล็อกผิดที่ (เช่น
+                                    สั่งเดินก่อนหันหน้า)</p>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3>วิธีแก้ไข (Debugging Tips)</h3>
+                        <div style="margin-top:15px;">
+                            <div style="display:flex; align-items:center; margin-bottom:15px;">
+                                <span style="font-size:1.5rem; margin-right:15px;">🐢</span>
+                                <div>Step-by-step: ลองไล่ทีละบล็อก</div>
+                            </div>
+                            <div style="display:flex; align-items:center; margin-bottom:15px;">
+                                <span style="font-size:1.5rem; margin-right:15px;">🗣️</span>
+                                <div>Say Variable: ให้ตัวละคร "พูด" ค่าตัวแปรออกมาดู</div>
+                            </div>
+                            <div style="display:flex; align-items:center;">
+                                <span style="font-size:1.5rem; margin-right:15px;">🧩</span>
+                                <div>Simplify: ตัดส่วนที่ไม่เกี่ยวออก ทดสอบทีละส่วน</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <footer
+                style="text-align:center; margin-top:80px; padding:40px; border-top:1px solid rgba(255,255,255,0.1); color:var(--text-secondary);">
+                <p>สร้างสรรค์เพื่อการศึกษา • Solving Problems with Scratch</p>
+            </footer>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
